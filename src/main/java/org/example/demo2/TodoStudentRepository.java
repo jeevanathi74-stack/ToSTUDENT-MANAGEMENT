@@ -1,4 +1,6 @@
 package org.example.demo2;
 
-public class TodoStudentRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface TodoStudentRepository extends JpaRepository <TodoStudent,Long >{
 }
